@@ -1,0 +1,15 @@
+---
+- name: playbook-1
+  hosts: all 
+
+  tasks:
+  # root user check
+  - name: Who am i
+    ansible.builtin.shell: whoami
+    register: whoami
+    changed_when: false
+    failed_when: false
+  
+  - name: Show whoami
+    ansible.builtin.debug:
+      var: whoami.stdout

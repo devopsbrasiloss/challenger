@@ -1,0 +1,22 @@
+---
+- name: playbook-4
+  hosts: all
+  become_method: sudo
+  become_user: root
+  
+  tasks:
+  # root user check
+  - name: Who am i
+    ansible.builtin.shell: whoami
+    register: whoami
+    changed_when: false
+    failed_when: false
+  
+  - name: Show whoami
+    ansible.builtin.debug:
+      var: whoami.stdout
+  
+  - name: Check if host is root
+    ansible.builtin.fail:
+      msg: "Host is not root"
+    when: whoami.stdout != "root"
