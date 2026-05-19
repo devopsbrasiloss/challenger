@@ -1,6 +1,6 @@
 # Desafio 01
 
-**Contexto:** Você acabou de receber um servidor Linux mal configurado (01-vm-01.ova), todos os passos de configuração, bem como toda e qualquer alteração devem ser evidenciadas e documentadas em um relatório, o mesmo deve ser enviado a nossa equipe de RH para avaliação técnica. O documento deve ser claro e sucinto com relação aos procedimentos realizados evidenciado o porque se fazem necessários. Observo que na segunda etapa que será com nossa equipe técnica, você deverá apresentá-lo.
+**Contexto:** Você acabou de receber um servidor Linux mal configurado [01-vm-01.ova](https://github.com/devopsbrasiloss/challenger/releases/tag/01-vm-01.ova-v1), todos os passos de configuração, bem como toda e qualquer alteração devem ser evidenciadas e documentadas em um relatório, o mesmo deve ser enviado a nossa equipe de RH para avaliação técnica. O documento deve ser claro e sucinto com relação aos procedimentos realizados evidenciado o porque se fazem necessários. Observo que na segunda etapa que será com nossa equipe técnica, você deverá apresentá-lo.
 
 ## Primeira parte:
 
