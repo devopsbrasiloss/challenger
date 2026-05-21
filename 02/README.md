@@ -10,7 +10,6 @@
 | Telefone / WhatsApp | |
 | E-mail | |
 | Pretensão salarial | |
-| Por onde ficou sabendo da vaga? | ☐ LinkedIn ☐ Grupos de WhatsApp/Telegram ☐ Outros canais |
 
 ---
 
